@@ -23,8 +23,10 @@ Sou **Diogo Neves Nunes Paulista**, do Paraná. Crio soluções com **Python e I
 
 ### 📌 Projeto em destaque
 
-**[Calculadora de Produção e Expedição](https://github.com/diogonevesnp/calculo_destino_producao)**<br>
-Ferramenta em Python que calcula bags, sacarias e granel a partir das bateladas produzidas, criada para resolver um problema real de uma linha de produção industrial.
+<a href="https://github.com/diogonevesnp/docxscore"><img src="https://raw.githubusercontent.com/diogonevesnp/docxscore/main/banner.png" alt="docxscore" width="100%"></a>
+
+**[docxscore](https://github.com/diogonevesnp/docxscore)** · [docxscore.com.br](https://docxscore.com.br)<br>
+Plataforma brasileira de futebol: placar ao vivo, agenda das partidas, onde assistir, análises e probabilidades, no site e no app Android.
 
 ### 📫 Onde me encontrar
 
