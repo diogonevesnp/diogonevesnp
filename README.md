@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Diogo Neves — Software Developer · Python & IA" width="100%">
+  <img src="./banner.png" alt="Diogo Neves — Software Developer · Python & IA" width="100%">
 </div>
 
 <br>
