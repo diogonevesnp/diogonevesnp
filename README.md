@@ -1,47 +1,35 @@
-# 🧑🏾‍💻 Diogo Neves
+<div align="center">
+  <img src="./banner.svg" alt="Diogo Neves — Software Developer · Python & IA" width="100%">
+</div>
 
-**`QA Engineer | Quality Assurance | Automação de Testes`**
+<br>
 
-Me chamo Diogo Neves Nunes Paulista, tenho 23 anos e sou natural do Paraná. Atualmente, curso Análise e Desenvolvimento de Sistemas na Unicesumar. Sou apaixonado por tecnologia e focado em garantir a qualidade, confiabilidade e performance de softwares através de processos de testes eficientes e automação.
+### 👋 Sobre mim
+
+Sou **Diogo Neves Nunes Paulista**, do Paraná. Crio soluções com **Python e Inteligência Artificial**: apps web, sites e bancos de dados que resolvem problemas reais.
+
+🎓 Análise e Desenvolvimento de Sistemas · Unicesumar
+
+### 🛠️ Tecnologias
 
 <p align="left">
-  <a href="https://github.com/diogonevesnp?tab=repositories&sort=stargazers">
-    <img alt="Total de estrelas" title="Total de estrelas GitHub" src="https://custom-icon-badges.demolab.com/github/stars/diogonevesnp?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"/>
-  </a>
-  <a href="https://github.com/diogonevesnp?tab=followers">
-    <img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/diogonevesnp?color=8A2BE2&labelColor=6A1BAA&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/diogonevesnp/" target="_blank">
-    <img alt="LinkedIn" title="Meu LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="42" alt="Supabase" title="Supabase">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="42" alt="VS Code" title="VS Code">
 </p>
 
----
+### 📌 Projeto em destaque
 
-### 🛠️ Skills em QA e Tecnologia
+**[Calculadora de Produção e Expedição](https://github.com/diogonevesnp/calculo_destino_producao)**<br>
+Ferramenta em Python que calcula bags, sacarias e granel a partir das bateladas produzidas, criada para resolver um problema real de uma linha de produção industrial.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" title="Python" alt="Python" style="margin-right: 15px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="50" title="Pytest" alt="Pytest" style="margin-right: 15px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="50" title="Playwright" alt="Playwright" style="margin-right: 15px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="50" title="Jira" alt="Jira" style="margin-right: 15px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" title="SQL" alt="SQL" style="margin-right: 15px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="46" title="Git" alt="Git" style="margin-right: 15px;"/>
-</div>
+### 📫 Onde me encontrar
 
-> **`Testes: Manuais e automatizados com Python (Pytest e Playwright)`** <br>
-> **`Gestão: Documentação de Bugs (Jira) e metodologias ágeis (Scrum/Kanban)`**.
----
-### 📊 Estatísticas
-
-<div align="left">
-  <img alt="GitHub Stats" height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diogonevesnp&theme=dracula" />
-  &nbsp;&nbsp;
-
----
-
-### 🔥 Contribuições
-
-<div align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=diogonevesnp&theme=dracula" />
-</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/diogonevesnp/"><img src="https://img.shields.io/badge/LinkedIn-262626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/diogonevesnp/"><img src="https://img.shields.io/badge/Instagram-262626?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@diogonevesnp"><img src="https://img.shields.io/badge/YouTube-262626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
