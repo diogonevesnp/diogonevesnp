@@ -23,10 +23,10 @@ Sou **Diogo Neves Nunes Paulista**, do Paraná. Crio soluções com **Python e I
 
 ### 📌 Projeto em destaque
 
-<a href="https://github.com/diogonevesnp/docxscore"><img src="https://raw.githubusercontent.com/diogonevesnp/docxscore/main/banner.png" alt="docxscore" width="100%"></a>
+<a href="https://github.com/diogonevesnp/docxscore"><img src="https://raw.githubusercontent.com/diogonevesnp/docxscore/main/banner.png" alt="Docxscore" width="100%"></a>
 
-**[docxscore](https://github.com/diogonevesnp/docxscore)** · [docxscore.com.br](https://docxscore.com.br)<br>
-Plataforma brasileira de futebol: placar ao vivo, agenda das partidas, onde assistir, análises e probabilidades, no site e no app Android.
+**[Docxscore](https://github.com/diogonevesnp/docxscore)** · [docxscore.com.br](https://docxscore.com.br)<br>
+Plataforma brasileira de futebol: placar ao vivo, agenda das partidas, onde assistir, análises e probabilidades, no navegador e no app Android, em fase de testes na Google Play.
 
 ### 📫 Onde me encontrar
 
